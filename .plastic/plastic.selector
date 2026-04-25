@@ -1,0 +1,4 @@
+repository "First_homework@tj_laimanxi@cloud.cn"
+  path "/"
+    br "/main"
+    co "/main"
